@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Midnight Classics — Aurelia 67</title>
+  <desc id="desc">Automotive history, reimagined.</desc>
+  <rect width="1200" height="630" fill="#090909"/>
+  <circle cx="930" cy="290" r="260" fill="#171717"/>
+  <path d="M232 395h600l80 42H180z" fill="#151515" stroke="#b59463" stroke-width="3"/>
+  <path d="M380 395c34-105 96-156 200-156h126c52 0 105 58 141 156" fill="#111111" stroke="#806b4b" stroke-width="3"/>
+  <circle cx="355" cy="440" r="54" fill="#080808" stroke="#b59463" stroke-width="12"/>
+  <circle cx="756" cy="440" r="54" fill="#080808" stroke="#b59463" stroke-width="12"/>
+  <text x="94" y="125" fill="#d5b784" font-family="Arial, sans-serif" font-size="18" letter-spacing="6">MIDNIGHT CLASSICS</text>
+  <text x="94" y="190" fill="#f2efe8" font-family="Georgia, serif" font-size="64">The art of motion.</text>
+  <text x="96" y="236" fill="#9d9a94" font-family="Arial, sans-serif" font-size="18" letter-spacing="2">AURELIA 67 / 1967</text>
+</svg>
